@@ -1,0 +1,11 @@
+collection_name: agent
+persist_directory: rag/chroma_db
+k: 3
+data_path: rag/data
+md5_hex_file_path: rag/md5.txt
+allowed_knowledge_file_types: ["txt", "pdf"]
+
+
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n", "\n", ".", "!", "?", "。", "！", "？", " ", ""]
